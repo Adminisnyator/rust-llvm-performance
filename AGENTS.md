@@ -1,3 +1,5 @@
+> This repository's own agent rules. Self-contained: no rules are imported from outside this repository.
+
 # AGENTS.md
 
 Guidance for coding agents working in this repository.

@@ -55,5 +55,4 @@ hand off a result another agent can reproduce.
 
 ## License
 
-No license file is included. All rights reserved by the author unless stated
-otherwise.
+Licensed under the MIT License. See [`LICENSE`](LICENSE).
